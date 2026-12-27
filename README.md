@@ -15,3 +15,8 @@ Find winning products for your store using AI-powered research.
 ## Launch offer
 
 Use code **LAUNCH30** for **30% off** (first 15 customers).
+
+## 🎬 Also try: AI Video Skill
+
+🆓 **[Try the AI Video Skill Free Lite Trial →](https://yacinez.gumroad.com/l/cwhcjs)**
+
